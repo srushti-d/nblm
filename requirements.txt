@@ -1,0 +1,6 @@
+streamlit
+chromadb
+python-pptx
+pypdf
+python-docx
+ollama
